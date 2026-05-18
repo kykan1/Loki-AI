@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --parchment: #f5f0e8;
+  --parchment-dark: #e8e0cc;
+  --ink: #2c2416;
+  --ink-light: #5c4a2a;
+  --red-pen: #b91c1c;
+  --green-check: #15803d;
+  --sidebar-bg: #ede8db;
+  --border-ink: #c4b48a;
+  font-family: 'Lora', Georgia, serif;
+  background-color: var(--parchment);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--parchment);
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* React Flow overrides */
+.react-flow__node { font-family: 'Lora', Georgia, serif; }
+.react-flow__background { background-color: var(--parchment); }
+.react-flow__edge-path { stroke: var(--border-ink); stroke-width: 2; }
+.react-flow__edge.animated path { stroke-dasharray: 5; }
+.react-flow__controls button {
+  background: var(--parchment);
+  border: 1px solid var(--border-ink);
+  color: var(--ink);
+}
+.react-flow__minimap { background: var(--parchment-dark); }
